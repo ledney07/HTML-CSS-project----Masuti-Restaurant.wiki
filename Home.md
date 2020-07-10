@@ -1,0 +1,1 @@
+Masuti-Restaurant wiki!
